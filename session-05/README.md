@@ -1,0 +1,2 @@
+- Implement Hero.tsx
+- added to /app/app.tsx
