@@ -1,0 +1,3 @@
+- Implement TechStack.tsx
+- Added to page.tsx
+- npm i react-icons --save
